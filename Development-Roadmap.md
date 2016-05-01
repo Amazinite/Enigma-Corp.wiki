@@ -61,6 +61,5 @@ Storylines
 - [ ] Enigma Corp (v0.6.0)
 - [ ] Andromedan (v0.8.0)
 - [ ] Termini (v0.7)
-- [ ] Afferter (v0.7)
-- [ ] Royalty (0.7)
-- [ ] ORM (?)
+- [ ] Royalty (?)
+- [ ] ORM vs Afferter (?)
