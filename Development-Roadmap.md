@@ -9,6 +9,16 @@ Eventually
 
 ***
 
+Add factions or finish existing ones (italicized factions are not yet added)
+- [ ] _The Royals_
+- [ ] _The Afferter_
+- [ ] The Termini
+- [ ] The Andromedans
+- [ ] ORM
+- [ ] Enigma Corp
+
+***
+
 A bunch of new ships that will be used in the campaign and for other things [v0.5.5]
 - [ ] Royalty Series (6 ships)
 - [ ] Missile Series (3 ships)
@@ -17,7 +27,7 @@ A bunch of new ships that will be used in the campaign and for other things [v0.
 - [ ] Mammoth Series (2 ships)
 - [ ] Reaper Series (2 ships)
 - [ ] ORM Series (3 ships at the moment)
-- [ ] Weather Series (8 ships)
+- [ ] Storm Series (8 ships)
 - [ ] Support Series (4 ships)
 - [ ] Capital Series (3 ships at the moment)
 - [ ] Surveillance Series (3 ships)
