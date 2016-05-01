@@ -65,6 +65,9 @@ New images for outfits (italicized names are one that I have images for, but wan
 - [ ] Portable Flamethrower
 - [ ] _Rail Rifle_
 
+New sounds (v0.5.x)
+- [ ] Antimatter Engines
+
 ***
 
 Storylines
