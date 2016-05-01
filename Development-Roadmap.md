@@ -2,6 +2,13 @@ This is pretty much just everything that I have planned for and when it will lik
 
 ***
 
+Eventually
+- [ ] High DPI Support
+- [ ] Copyright files and headers
+- [ ] Make sure everything checks out with the [quality checklist](https://github.com/endless-sky/endless-sky/wiki/QualityChecklist)
+
+***
+
 A bunch of new ships that will be used in the campaign and for other things [v0.5.5]
 - [ ] Royalty Series (6 ships)
 - [ ] Missile Series (3 ships)
