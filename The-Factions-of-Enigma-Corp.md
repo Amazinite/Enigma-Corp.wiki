@@ -10,6 +10,8 @@ Outer Rim Mining is a sister corporation to Enigma Corp located inside of the Ou
 
 ### The Royals
 
+A galactic monarchy.
+
 # Alien Factions
 
 ### The Andromedans
@@ -30,3 +32,5 @@ Lately, Andromedan ships have been rarely seen entering the Milky Way through th
 Little is known about the Termini, as they have only been recently sighted flying around human space, starting shortly after the end of the Pug War. Some claim to have seen Termini scout ships, which is only what we can assume they are, flying out of the wormhole that was left behind by the Pug. None of the other alien races that we are able to contact have any information on the Termini. One can only hope that they are here for peace and not war. 
 
 ### The Afferters
+
+Just some random alien race.
