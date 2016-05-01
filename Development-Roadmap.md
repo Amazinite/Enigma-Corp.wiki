@@ -47,3 +47,12 @@ New images for outfits (italicized names are one that I have images for, but wan
 - [ ] _Plasma Rifle_
 - [ ] Portable Flamethrower
 - [ ] _Rail Rifle_
+
+***
+
+Storylines
+- [ ] Enigma Corp (v0.6.0)
+- [ ] Andromedan (v0.8.0
+- [ ] Termini (v0.7.0)
+- [ ] Afferter (v0.7.0)
+- [ ] ORM (?)
