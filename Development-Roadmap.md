@@ -2,7 +2,7 @@ This is pretty much just everything that I have planned for and when it will lik
 
 ***
 
-A bunch of new ships that will be used in the campaign and for other things
+A bunch of new ships that will be used in the campaign and for other things [v0.5.5]
 - [ ] Royalty Series (6 ships)
 - [ ] Missile Series (3 ships)
 - [ ] Greek Series (5 ships)
@@ -16,7 +16,7 @@ A bunch of new ships that will be used in the campaign and for other things
 - [ ] Surveillance Series (3 ships)
 - [ ] Random Ships (8 ships at the moment)
 
-New images for outfits (italicized names are one that I have images for, but want new versions of)
+New images for outfits (italicized names are one that I have images for, but want new versions of) [v0.5.6]
 - [ ] Arc Discharger
 - [ ] Cryo Beam
 - [ ] EMP device
