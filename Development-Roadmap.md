@@ -73,7 +73,7 @@ New Sounds (v0.x.x)
 
 Storylines
 - [ ] Enigma Corp (v0.6.0)
-- [ ] Andromedan (v0.8.0)
-- [ ] Termini (v0.7)
+- [ ] Andromedan (?)
+- [ ] Termini (?)
 - [ ] Royalty (?)
 - [ ] ORM vs Afferter (?)
