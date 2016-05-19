@@ -22,7 +22,7 @@ Add factions or finish existing ones (italicized factions are not yet added)
 A bunch of new ships (51) that will be used in the campaign and for other things [v0.5.5]
 - [ ] Royalty Series (6 ships)
 - [ ] Missile Series (3 ships)
-- [ ] Greek Series (5 ships)
+- [ ] Mythic Series (5 ships)
 - [ ] Carrier Series (4 ships)
 - [ ] Mammoth Series (2 ships)
 - [ ] Reaper Series (2 ships)
