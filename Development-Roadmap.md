@@ -3,7 +3,7 @@ This is pretty much just everything that I have planned for and when it will lik
 ***
 
 Eventually
-- [ ] High DPI Support
+- [ ] Complete High DPI Support
 - [ ] Copyright files and headers
 - [ ] Make sure everything checks out with the [quality checklist](https://github.com/endless-sky/endless-sky/wiki/QualityChecklist)
 
@@ -65,8 +65,9 @@ New images for outfits (italicized names are one that I have images for, but wan
 - [ ] Portable Flamethrower
 - [ ] _Rail Rifle_
 
-New sounds (v0.5.x)
-- [ ] Antimatter Engines
+New Sounds (v0.x.x)
+- [ ] Everything
+
 
 ***
 
