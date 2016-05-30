@@ -4,7 +4,11 @@ This is pretty much just everything that I have planned for and when it will lik
 
 Eventually
 - [ ] Complete High DPI Support
-- [ ] Copyright files and headers
+   - [ ] Ships
+   - [ ] Outfit images
+   - [ ] Projectiles
+   - [ ] Secondary weapon icons
+- [ ] Copyright file
 - [ ] Make sure everything checks out with the [quality checklist](https://github.com/endless-sky/endless-sky/wiki/QualityChecklist)
 
 ***
