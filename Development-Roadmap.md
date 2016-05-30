@@ -25,17 +25,41 @@ Add factions or finish existing ones (italicized factions are not yet added)
 
 A bunch of new ships that will be used in the campaign and for other things [v0.5.5]
 - [ ] Royalty Series (6 ships)
+   - [ ] Sketch/GIMP versions
+   - [ ] Blender Versions
 - [ ] Missile Series (3 ships)
+   - [ ] Sketch/GIMP versions
+   - [ ] Blender Versions
 - [ ] Mythic Series (5 ships)
+   - [ ] Sketch/GIMP versions
+   - [ ] Blender Versions
 - [ ] Carrier Series (4 ships)
+   - [ ] Sketch/GIMP versions
+   - [ ] Blender Versions
 - [ ] Mammoth Series (2 ships)
+   - [ ] Sketch/GIMP versions
+   - [ ] Blender Versions
 - [ ] Reaper Series (2 ships)
+   - [ ] Sketch/GIMP versions
+   - [ ] Blender Versions
 - [ ] ORM Series (1 ship at the moment)
+   - [ ] Sketch/GIMP versions
+   - [ ] Blender Versions
 - [ ] Storm Series (8 ships)
+   - [ ] Sketch/GIMP versions
+   - [ ] Blender Versions
 - [ ] Support Series (4 ships)
+   - [ ] Sketch/GIMP versions
+   - [ ] Blender Versions
 - [ ] Capital Series (3 ships at the moment)
+   - [ ] Sketch/GIMP versions
+   - [ ] Blender Versions
 - [ ] Surveillance Series (3 ships)
+   - [ ] Sketch/GIMP versions
+   - [ ] Blender Versions
 - [ ] Random Ships (8 ships at the moment)
+   - [ ] Sketch/GIMP versions
+   - [ ] Blender Versions
 
 New images for outfits (italicized names are one that I have images for, but want new versions of) [v0.5.6]
 - [ ] Arc Discharger
