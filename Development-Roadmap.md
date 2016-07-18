@@ -7,8 +7,11 @@ Eventually
    - [ ] Ships
    - [ ] Outfit images
    - [ ] Projectiles
-   - [ ] Secondary weapon icons
-- [ ] Copyright file
+   - [ ] Icons
+   - [ ] Effects
+   - [ ] Blackhole
+- [x] Copyright file
+- [x] Copyright header things
 - [ ] Make sure everything checks out with the [quality checklist](https://github.com/endless-sky/endless-sky/wiki/QualityChecklist)
 
 ***
@@ -20,6 +23,7 @@ Add factions or finish existing ones (italicized factions are not yet added)
 - [ ] The Andromedans
 - [ ] ORM
 - [ ] Enigma Corp
+- [ ] Freelancers
 
 ***
 
@@ -77,6 +81,7 @@ New Sounds (v0.x.x)
 
 Storylines
 - [ ] Enigma Corp (v0.6.0)
+- [ ] Freelancers (?)
 - [ ] Andromedan (?)
 - [ ] Termini (?)
 - [ ] Royalty (?)
