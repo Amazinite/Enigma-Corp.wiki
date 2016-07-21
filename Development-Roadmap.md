@@ -57,7 +57,7 @@ New images for outfits (italicized names are one that I have images for, but wan
 - [ ] Grav Bomb
 - [ ] _Grav Wave Generator_
 - [ ] Shrapnel Cannon + ammunition
-- [ ] _Different level Reinforced Hull Plating_
+- [x] _Different level Reinforced Hull Plating_
 - [ ] Heat Sink
 - [ ] _Black Hole Reactor_
 - [ ] _Cold Fusion Reactor_
