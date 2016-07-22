@@ -16,7 +16,7 @@ Eventually
 
 ***
 
-Add factions or finish existing ones (italicized factions are not yet added)
+Add factions or finish existing ones (italicized factions are not yet added) [v0.5.x]
 - [ ] _The Royals_
 - [ ] _The Afferter_
 - [ ] The Termini
@@ -27,7 +27,7 @@ Add factions or finish existing ones (italicized factions are not yet added)
 
 ***
 
-A bunch of new ships that will be used in the campaign and for other things [v0.5.5]
+A bunch of new ships that will be used in the campaign and for other things
 - [ ] Royalty Series (6 ships)
 - [ ] Missile Series (3 ships)
 - [ ] Mythic Series (5 ships)
@@ -41,7 +41,7 @@ A bunch of new ships that will be used in the campaign and for other things [v0.
 - [ ] Surveillance Series (3 ships)
 - [ ] Random Ships (8 ships at the moment)
 
-New images for outfits (italicized names are one that I have images for, but want new versions of) [v0.5.6]
+New images for outfits (italicized names are one that I have images for, but want new versions of) [v0.5.x and v0.6.x]
 - [ ] Arc Discharger
 - [ ] Cryo Beam
 - [ ] EMP device
@@ -73,10 +73,6 @@ New images for outfits (italicized names are one that I have images for, but wan
 - [ ] Portable Flamethrower
 - [ ] _Rail Rifle_
 
-New Sounds (v0.x.x)
-- [ ] Everything
-
-
 ***
 
 Storylines
@@ -85,4 +81,4 @@ Storylines
 - [ ] Andromedan (?)
 - [ ] Termini (?)
 - [ ] Royalty (?)
-- [ ] ORM vs Afferter (?)
+- [ ] ORM vs Some alien race (?)
