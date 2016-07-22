@@ -18,7 +18,7 @@ Eventually
 
 Add factions or finish existing ones (italicized factions are not yet added) [v0.5.x]
 - [ ] _The Royals_
-- [ ] _The Afferter_
+- [ ] _The Afferter_ (name subject to change)
 - [ ] The Termini
 - [ ] The Andromedans
 - [ ] ORM
@@ -59,11 +59,7 @@ New images for outfits (italicized names are one that I have images for, but wan
 - [ ] Shrapnel Cannon + ammunition
 - [x] _Different level Reinforced Hull Plating_
 - [ ] Heat Sink
-- [ ] _Black Hole Reactor_
-- [ ] _Cold Fusion Reactor_
-- [ ] _The 3 atomic batteries_
 - [ ] Fuel Powered Generator
-- [ ] _Red Star Core_
 - [ ] _Antimatter Engines_
 - [ ] Breach Shotgun
 - [ ] _Incendiary Grenades_
