@@ -16,18 +16,18 @@ Eventually
 
 ***
 
-Add factions or finish existing ones (italicized factions are not yet added) [v0.5.x]
-- [ ] _The Royals_
-- [ ] _The Afferter_ (name subject to change)
-- [ ] The Termini
-- [ ] The Andromedans
-- [ ] ORM
-- [ ] Enigma Corp
-- [ ] Freelancers
+Add factions or finish existing ones (italicized factions are not yet added)
+- [ ] _The Royals_ [Add v0.6.x]
+- [ ] _The Afferter_ (name subject to change) [Add v0.6.x]
+- [ ] The Termini [Finish ???]
+- [ ] The Andromedans [Finish ???]
+- [ ] ORM [Finish v0.6.0]
+- [ ] Enigma Corp [Finish v0.6.0]
+- [ ] Freelancers [Finish ???]
 
 ***
 
-A bunch of new ships that will be used in the campaign and for other things
+A bunch of new ships that will be used in the campaign and for other things [v0.5.x]
 - [ ] Royalty Series (6 ships)
 - [ ] Missile Series (3 ships)
 - [ ] Mythic Series (5 ships)
