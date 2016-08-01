@@ -34,6 +34,7 @@ A bunch of new ships that will be used in the campaign and for other things [v0.
 - [ ] Carrier Series (4 ships)
    - [ ] Mammoth Sub-Series (2 ships)
    - [ ] Reaper Sub-series (3 ships)
+
    Sub-series ships not counted in main series ships
 - [ ] ORM Series (1 ship at the moment)
 - [ ] Storm Series (8 ships)
