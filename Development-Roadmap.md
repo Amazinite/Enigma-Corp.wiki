@@ -16,32 +16,70 @@ Eventually
 
 ***
 
-Add factions or finish existing ones (italicized factions are not yet added)
-- [ ] _The Royals_ [Add v0.6.x]
-- [ ] _The Afferter_ (name subject to change) [Add v0.6.x]
-- [ ] The Termini [Finish ???]
-- [ ] The Andromedans [Finish ???]
-- [ ] ORM [Finish v0.6.0]
-- [ ] Enigma Corp [Finish v0.6.0]
-- [ ] Freelancers [Finish ???]
+A bunch of new ships that will be used in the campaign and for other things [v0.5.x]
+Most of these are just image ideas with names slapped on them that I actually need to do the work on.
+
+Random Ships: 8 ships (so far)
+- [ ] Stat Data
+- [ ] Pixel Images (optional)
+- [ ] Blender Models
+- [ ] Postprocessed
+
+Surveillance/Transport Series: 3 ships
+- [ ] Stat Data
+- [ ] Pixel Images (optional)
+- [ ] Blender Models
+- [ ] Postprocessed
+
+Storm Series: 8 ships
+- [ ] Stat Data
+- [ ] Pixel Images (optional)
+- [ ] Blender Models
+- [ ] Postprocessed
+
+Carrier Series: 9 ships
+- [ ] Stat Data
+- [ ] Pixel Images (optional)
+- [ ] Blender Models
+- [ ] Postprocessed
+
+Missile Series: 3 ships
+- [ ] Stat Data
+- [ ] Pixel Images (optional)
+- [ ] Blender Models
+- [ ] Postprocessed
+
+Mythic Series: 5 ships
+- [ ] Stat Data
+- [ ] Pixel Images (optional)
+- [ ] Blender Models
+- [ ] Postprocessed
+
+Support Series: 4 ships
+- [ ] Stats
+- [ ] Pixel Image (optional)
+- [ ] Blender Model
+- [ ] Postprocessed
+
+Royalty Series: 6 ships
+- [ ] Stats
+- [ ] Pixel Image (optional)
+- [ ] Blender Model
+- [ ] Postprocessed
+
+ORM Series: 1 ship (so far)
+- [ ] Stats
+- [ ] Pixel Image (optional)
+- [ ] Blender Model
+- [ ] Postprocessed
+
+Capital Series: 3 ships (so far)
+- [ ] Stats
+- [ ] Pixel Image (optional)
+- [ ] Blender Model
+- [ ] Postprocessed
 
 ***
-
-A bunch of new ships that will be used in the campaign and for other things [v0.5.x]
-- [ ] Royalty Series (6 ships)
-- [ ] Missile Series (3 ships)
-- [ ] Mythic Series (5 ships)
-- [ ] Carrier Series (4 ships)
-   - [ ] Mammoth Sub-Series (2 ships)
-   - [ ] Reaper Sub-series (3 ships)
-
-   Sub-series ships not counted in main series ships
-- [ ] ORM Series (1 ship at the moment)
-- [ ] Storm Series (8 ships)
-- [ ] Support Series (4 ships)
-- [ ] Capital Series (3 ships at the moment)
-- [ ] Surveillance Series (3 ships)
-- [ ] Random Ships (8 ships at the moment)
 
 New images for outfits (italicized names are one that I have images for, but want new versions of) [v0.5.x and v0.6.x]
 - [ ] Arc Discharger
@@ -60,7 +98,6 @@ New images for outfits (italicized names are one that I have images for, but wan
 - [ ] _Grav Wave Generator_
 - [ ] Shrapnel Cannon + ammunition
 - [x] _Different level Reinforced Hull Plating_
-- [ ] Heat Sink
 - [ ] Fuel Powered Generator
 - [ ] _Antimatter Engines_
 - [ ] Breach Shotgun
@@ -73,7 +110,7 @@ New images for outfits (italicized names are one that I have images for, but wan
 
 ***
 
-Storylines
+Storylines and factions
 - [ ] Enigma Corp (v0.6.0)
 - [ ] Freelancers (?)
 - [ ] Andromedan (?)
