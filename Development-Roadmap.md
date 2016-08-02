@@ -17,6 +17,7 @@ Eventually
 ***
 
 A bunch of new ships that will be used in the campaign and for other things [v0.5.x]
+
 Most of these are just image ideas with names slapped on them that I actually need to do the work on.
 
 Random Ships: 8 ships (so far)
