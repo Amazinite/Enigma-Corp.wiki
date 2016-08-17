@@ -1,4 +1,4 @@
-Welcome to Enigma Corp!
+# Welcome to Enigma Corp!
 
 Enigma Corp is an ever expanding mod that takes you through the adventures of the Enigma Corporation, a strange and greedy corporation that has only just recently surfaced onto the open market and is already doing big things. Both an outfit development and ship creation company, the Corporation has taken the market by storm, introducing new and exciting things to the general public that have never been seen before. 
 
